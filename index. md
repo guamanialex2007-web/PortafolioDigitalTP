@@ -1,7 +1,106 @@
-# teoria de la programación
+---
+title: Portafolio Digital - Unidad 1
+---
 
-## unidad 1
+<div align="center">
 
-## unidad 2
+# 🎓 Portafolio Digital de Aprendizaje  
+## Teoría de la Programación – Unidad 1
 
-## unidad 3
+**Universidad Nacional de Loja**  
+**Carrera de Computación**
+
+</div>
+
+---
+
+## Datos Informativos
+
+| Campo | Información |
+|------|-------------|
+| **Universidad** | Universidad Nacional de Loja |
+| **Carrera** | Computación |
+| **Asignatura** | Teoría de la Programación |
+| **Estudiante** | Alex Guaman |
+| **Docente** | Lopez Faican Lissette Geoconda |
+| **Período** | 2026 – I |
+
+---
+
+##  Presentación
+
+Este portafolio digital recopila los aprendizajes desarrollados en la Unidad 1 de la asignatura **Teoría de la Programación**, integrando conceptos, ejemplos, diagramas, ejercicios prácticos y una reflexión crítica sobre el proceso de aprendizaje.
+
+---
+
+#  Unidad 1 – Fundamentos de Programación
+
+##  Algoritmo
+
+Un algoritmo es un conjunto ordenado y finito de pasos que permite resolver un problema específico.
+
+### Características principales
+
+| Característica | Descripción |
+|---|---|
+| **Finito** | Tiene inicio y fin |
+| **Preciso** | Cada paso debe ser claro |
+| **Ordenado** | Sigue una secuencia lógica |
+
+---
+
+##  Pseudocódigo
+
+El pseudocódigo permite representar una solución usando instrucciones similares al lenguaje de programación, pero de forma más sencilla.
+
+```text
+Inicio
+    Leer base
+    Leer altura
+    area ← base * altura
+    Escribir area
+Fin
+
+##Diagrama de flujo
+Un diagrama de flujo es una representación gráfica de un algoritmo que muestra paso a paso cómo se resuelve un problema mediante símbolos conectados por flechas.
+Inicio
+   |
+Leer nota1, nota2, nota3
+   |
+promedio = (nota1 + nota2 + nota3) / 3
+   |
+Mostrar promedio
+   |
+Fin
+##Codificación en Python
+# Cálculo del promedio de tres calificaciones
+
+nota1 = float(input("Ingrese la primera nota: "))
+nota2 = float(input("Ingrese la segunda nota: "))
+nota3 = float(input("Ingrese la tercera nota: "))
+
+promedio = (nota1 + nota2 + nota3) / 3
+
+print("El promedio final es:", promedio)
+
+##Prueba de escritorio
+La prueba de escritorio es una técnica para revisar un algoritmo manualmente, sin usar la computadora.Básicamente, simulas paso a paso lo que haría el programa, usando papel o una tabla, para ver si funciona correctamente.
+| Nota 1 | Nota 2 | Nota 3 | Operación         | Promedio |
+| ------ | ------ | ------ | ----------------- | -------- |
+| 8      | 9      | 10     | (8 + 9 + 10) / 3  | 9        |
+| 7      | 8      | 9      | (7 + 8 + 9) / 3   | 8        |
+| 10     | 10     | 9      | (10 + 10 + 9) / 3 | 9.67     |
+
+##Principales dificultades
+Una de las principales dificultades fue ordenar bien las ideas antes de programar, porque aunque sabes qué quieres hacer, no siempre es fácil estructurarlo paso a paso.También costó un poco diferenciar entre algoritmo, pseudocódigo y programa, ya que son parecidos pero tienen funciones distintas.Y otra cosa fue entender la prueba de escritorio, que al inicio parece innecesaria, pero en realidad ayuda bastante a ver si el algoritmo funciona antes de ejecutarlo.
+
+## Reflexión crítica
+El desarrollo de esta actividad permitió comprender que la programación no consiste únicamente en escribir código, sino en analizar un problema, diseñar una solución ordenada y comprobar que funcione correctamente.Los algoritmos, el pseudocódigo y los diagramas de flujo son herramientas importantes porque ayudan a pensar de manera lógica y estructurada. Además, la práctica con estructuras secuenciales fortalece las bases necesarias para avanzar hacia temas más complejos de programación.
+
+##Bibliografía
+[1] J. C. Deitel y P. J. Deitel, Introducción a la programación, Pearson, 2020.
+[2] A. B. Downey, Think Python: How to Think Like a Computer Scientist, 2nd ed., Green Tea Press, 2020.
+[3] M. Lutz, Learning Python, 5th ed., O’Reilly Media, 2021.
+
+##Declaración de uso de Inteligencia Artificial Generativa
+Para el desarrollo de este portafolio se utilizó Inteligencia Artificial Generativa como herramienta de apoyo académico, principalmente para organizar ideas, mejorar la redacción y reforzar la comprensión de los contenidos estudiados en la Unidad 1. El contenido fue revisado y adaptado según los requerimientos de la actividad.
